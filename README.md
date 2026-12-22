@@ -78,3 +78,19 @@ Self-hosted, open-source enterprise collaboration alternatives, sorted by **GitH
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to open a pull request to add more open-source enterprise collaboration tools or update pricing and market metrics.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Collaboration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Collaboration&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Enterprise Collaboration**! 🙏 If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing your favorite tools
+- 📢 **Sharing** it with your team and network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
