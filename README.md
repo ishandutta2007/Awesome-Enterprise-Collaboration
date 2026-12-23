@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Collaboration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Collaboration?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Collaboration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Collaboration?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Collaboration/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -42,36 +42,36 @@ Sorted by **company revenue** (descending).
 
 ## 🛠️ Open-Source
 
-Self-hosted, open-source enterprise collaboration alternatives, sorted by **GitHub stars** (descending) within each category.
+Self-hosted, open-source enterprise collaboration alternatives, sorted by **GitHub_Stars** (descending) within each category.
 
 ### 📁 Productivity Suites & File Collaboration
-- **[Syncthing](https://github.com/syncthing/syncthing)** [![GitHub stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers) — Continuous, decentralized peer-to-peer file synchronization.
-- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers) — Self-hosted file sync, docs, calendar, contacts, and video calls (alternative to Google Workspace / Microsoft 365).
-- **[ownCloud](https://github.com/owncloud/core)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/core?style=social&color=white)](https://github.com/owncloud/core/stargazers) — Enterprise self-hosted file sync and share platform.
-- **[ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer)** [![GitHub stars](https://img.shields.io/github/stars/ONLYOFFICE/DocumentServer?style=social&color=white)](https://github.com/ONLYOFFICE/DocumentServer/stargazers) — Open-source online office suite with high compatibility with MS Office formats.
-- **[Collabora Online](https://github.com/CollaboraOnline/online)** [![GitHub stars](https://img.shields.io/github/stars/CollaboraOnline/online?style=social&color=white)](https://github.com/CollaboraOnline/online/stargazers) — LibreOffice-based online office suite for collaborative document, spreadsheet, and presentation editing.
+- **[Syncthing](https://github.com/syncthing/syncthing)** [![GitHub_Stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers) — Continuous, decentralized peer-to-peer file synchronization.
+- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers) — Self-hosted file sync, docs, calendar, contacts, and video calls (alternative to Google Workspace / Microsoft 365).
+- **[ownCloud](https://github.com/owncloud/core)** [![GitHub_Stars](https://img.shields.io/github/stars/owncloud/core?style=social&color=white)](https://github.com/owncloud/core/stargazers) — Enterprise self-hosted file sync and share platform.
+- **[ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer)** [![GitHub_Stars](https://img.shields.io/github/stars/ONLYOFFICE/DocumentServer?style=social&color=white)](https://github.com/ONLYOFFICE/DocumentServer/stargazers) — Open-source online office suite with high compatibility with MS Office formats.
+- **[Collabora Online](https://github.com/CollaboraOnline/online)** [![GitHub_Stars](https://img.shields.io/github/stars/CollaboraOnline/online?style=social&color=white)](https://github.com/CollaboraOnline/online/stargazers) — LibreOffice-based online office suite for collaborative document, spreadsheet, and presentation editing.
 
 ### 💬 Team Messaging & Chat
-- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers) — Customizable open-source communications platform with team chat, omnichannel, and federation.
-- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers) — Open-source, self-hosted team messaging and workflow platform (alternative to Slack).
-- **[Zulip](https://github.com/zulip/zulip)** [![GitHub stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers) — Open-source team chat organized around topic-based threading.
-- **[Element / Matrix](https://github.com/element-hq/element-web)** [![GitHub stars](https://img.shields.io/github/stars/element-hq/element-web?style=social&color=white)](https://github.com/element-hq/element-web/stargazers) — Decentralized, end-to-end encrypted messaging and collaboration built on the Matrix protocol.
+- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub_Stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers) — Customizable open-source communications platform with team chat, omnichannel, and federation.
+- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers) — Open-source, self-hosted team messaging and workflow platform (alternative to Slack).
+- **[Zulip](https://github.com/zulip/zulip)** [![GitHub_Stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers) — Open-source team chat organized around topic-based threading.
+- **[Element / Matrix](https://github.com/element-hq/element-web)** [![GitHub_Stars](https://img.shields.io/github/stars/element-hq/element-web?style=social&color=white)](https://github.com/element-hq/element-web/stargazers) — Decentralized, end-to-end encrypted messaging and collaboration built on the Matrix protocol.
 
 ### 🎥 Video Conferencing
-- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers) — Open-source, WebRTC-based video conferencing solution (alternative to Zoom / Webex).
-- **[BigBlueButton](https://github.com/bigbluebutton/bigbluebutton)** [![GitHub stars](https://img.shields.io/github/stars/bigbluebutton/bigbluebutton?style=social&color=white)](https://github.com/bigbluebutton/bigbluebutton/stargazers) — Open-source web conferencing system with whiteboards, breakout rooms, and recording.
+- **[Jitsi Meet](https://github.com/jitsi/jitsi-meet)** [![GitHub_Stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=social&color=white)](https://github.com/jitsi/jitsi-meet/stargazers) — Open-source, WebRTC-based video conferencing solution (alternative to Zoom / Webex).
+- **[BigBlueButton](https://github.com/bigbluebutton/bigbluebutton)** [![GitHub_Stars](https://img.shields.io/github/stars/bigbluebutton/bigbluebutton?style=social&color=white)](https://github.com/bigbluebutton/bigbluebutton/stargazers) — Open-source web conferencing system with whiteboards, breakout rooms, and recording.
 
 ### 📚 Knowledge Base & Wikis
-- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers) — Open-source workspace for notes, wikis, and databases (alternative to Notion).
-- **[SiYuan](https://github.com/siyuan-note/siyuan)** [![GitHub stars](https://img.shields.io/github/stars/siyuan-note/siyuan?style=social&color=white)](https://github.com/siyuan-note/siyuan/stargazers) — Privacy-first personal and team knowledge management system with block-level referencing.
-- **[Logseq](https://github.com/logseq/logseq)** [![GitHub stars](https://img.shields.io/github/stars/logseq/logseq?style=social&color=white)](https://github.com/logseq/logseq/stargazers) — Privacy-first, open-source knowledge base and outliner.
-- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers) — Fast, collaborative knowledge base and team wiki (alternative to Notion / Confluence).
-- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers) — Simple, self-hosted platform for organizing and storing team documentation.
+- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub_Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers) — Open-source workspace for notes, wikis, and databases (alternative to Notion).
+- **[SiYuan](https://github.com/siyuan-note/siyuan)** [![GitHub_Stars](https://img.shields.io/github/stars/siyuan-note/siyuan?style=social&color=white)](https://github.com/siyuan-note/siyuan/stargazers) — Privacy-first personal and team knowledge management system with block-level referencing.
+- **[Logseq](https://github.com/logseq/logseq)** [![GitHub_Stars](https://img.shields.io/github/stars/logseq/logseq?style=social&color=white)](https://github.com/logseq/logseq/stargazers) — Privacy-first, open-source knowledge base and outliner.
+- **[Outline](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers) — Fast, collaborative knowledge base and team wiki (alternative to Notion / Confluence).
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers) — Simple, self-hosted platform for organizing and storing team documentation.
 
 ### 📋 Project & Work Management
-- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers) — Open-source project planning tool for issues, sprints, and roadmaps.
-- **[Focalboard](https://github.com/mattermost-community/focalboard)** [![GitHub stars](https://img.shields.io/github/stars/mattermost-community/focalboard?style=social&color=white)](https://github.com/mattermost-community/focalboard/stargazers) — Open-source project management tool for Kanban boards, tables, and calendars.
-- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) — Open-source project management software with Gantt charts, agile boards, and time tracking (alternative to Asana / Monday.com).
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers) — Open-source project planning tool for issues, sprints, and roadmaps.
+- **[Focalboard](https://github.com/mattermost-community/focalboard)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost-community/focalboard?style=social&color=white)](https://github.com/mattermost-community/focalboard/stargazers) — Open-source project management tool for Kanban boards, tables, and calendars.
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) — Open-source project management software with Gantt charts, agile boards, and time tracking (alternative to Asana / Monday.com).
 
 ---
 
